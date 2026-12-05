@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.o
+*.out
+bench-cpu
+*.bin
+*.pdf
+*.age
+node_modules/
+.env
